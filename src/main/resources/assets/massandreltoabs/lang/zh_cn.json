@@ -1,0 +1,18 @@
+{
+  "item_group.massandreltoabs.combie_mods_item": "Combie Mods Item",
+  "item.massandreltoabs.deep_ripple_ocean_riptide": "渊海涟涛",
+  "item.massandreltoabs.soul_echo_shrieker": "幽鸣回响",
+  "item.massandreltoabs.storm_of_the_end": "终焉风暴",
+  "item.massandreltoabs.chill_moon_glow": "寒月辉光",
+  "item.massandreltoabs.blaze_sun_corona": "炽日曜冕",
+  "effect.massandreltoabs.skill_cd": "技能抵抗",
+
+
+  "item.massandreltoabs.*.tooltip_hide_shift":"按住Shift显示更多",
+  "item.massandreltoabs.deep_ripple_ocean_riptide.tooltip_constant_shift": "被动技能:§b[潮汐]§r",
+  "item.massandreltoabs.deep_ripple_ocean_riptide.tooltip_display_shift": "§b[潮汐]§r\n -§4攻击时§r\n 根据持有者(或物品作为弹射物时)、敌人中在§b水中§r的数量n，额外造成伤害",
+  "item.massandreltoabs.soul_echo_shrieker.tooltip_constant_shift": "被动技能:§c[魂焰侵蚀]§r、§d[灵魂回响]§r",
+  "item.massandreltoabs.soul_echo_shrieker.tooltip_display_shift": "§c[魂焰侵蚀]§r\n -§4攻击时§r\n 根据目标§c燃烧时间(tick)§r造成额外§c燃烧伤害§r与§c燃烧时间§r，\n 该效果可被火焰附加附魔增强\n§d[灵魂回响]§r\n -§4攻击时§r\n 有概率使得持有者获得§d生命恢复§r效果，持有者若在§c火焰§r中会加强获得的效果与触发概率",
+  "item.massandreltoabs.storm_of_the_end.tooltip_constant_shift": "被动技能:§l[风暴]§r、§5[终界]§r",
+  "item.massandreltoabs.storm_of_the_end.tooltip_display_shift": "§l[风暴]§r\n -§4攻击时§r\n 卷起目标\n 造成目标§d当前生命值§r0.5%%~2%%的§l雷击伤害§r(CD:2s)\n§5[终界]§r\n -§4攻击时§r\n 若目标§d生命值§r<50%%，尝试造成一次覆盖伤害的§5魔法伤害§r(CD:2s)"
+}

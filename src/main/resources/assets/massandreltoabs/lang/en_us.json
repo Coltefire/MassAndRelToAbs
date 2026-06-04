@@ -1,0 +1,19 @@
+{
+  "item_group.massandreltoabs.combie_mods_item": "Combie Mods Item",
+  "item.massandreltoabs.deep_ripple_ocean_riptide": "Deep Ripple Ocean Riptide",
+  "item.massandreltoabs.soul_echo_shrieker": "Soul Echo Shrieker",
+  "item.massandreltoabs.storm_of_the_end": "Storm Of The End",
+  "item.massandreltoabs.chill_moon_glow": "Chill Moon Glow",
+  "item.massandreltoabs.blaze_sun_corona": "Blaze Sun Corona",
+  "effect.massandreltoabs.skill_cd": "Skill CD",
+
+  
+  
+  "item.massandreltoabs.*.tooltip_hide_shift":"Hold Shift to show more ",
+  "item.massandreltoabs.deep_ripple_ocean_riptide.tooltip_constant_shift": "Passive skill §b[Tide]§r",
+  "item.massandreltoabs.deep_ripple_ocean_riptide.tooltip_display_shift": "§b[Tide]§r\n-§4When attacking§r\n Deal additional damage according to the number of§b in water§r of the owner(or item as a projectile) and enemies",
+  "item.massandreltoabs.soul_echo_shrieker.tooltip_constant_shift": "Passive skill §c[SoulFire erosion]§r §d[Soul echo]§r",
+  "item.massandreltoabs.soul_echo_shrieker.tooltip_display_shift": "§c[SoulFire erosion]§r\n-§4When attacking§r\n According to the target§c burn time(tick)§r\n Deals additional§c burn damage§r and§c burn time§r\n This effect can be enhanced by fire aspect enchantment\n§d[Soul echo]§r\n-§4When attacking§r\n Has chance to get the §d Regeneration §r effect\n The chance and the effect will increase when the holder§c In Fire§r",
+  "item.massandreltoabs.storm_of_the_end.tooltip_constant_shift": "Passive skill §l[The Storm]§r §5[The End]§r",
+  "item.massandreltoabs.storm_of_the_end.tooltip_display_shift": "§l[The Storm] §r \n-§4When attacking§r\n Rolling up the target\n Additional damage with§d target current health§r 0.5%%~2%% of§l Lightning damage§r (CD:2s)\n§5[The End]§r\n-§4When attacking§r\n If§d target life value§r < 50%%,Attempt to deal an override damage§5 Magic Damage§r(CD:2s)"
+}
